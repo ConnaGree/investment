@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { buildWhatsAppShareUrl } from "@/lib/contact";
 
@@ -10,9 +10,8 @@ type ShareWhatsAppProps = {
 };
 
 export function ShareWhatsApp({ label, text, path, className }: ShareWhatsAppProps) {
-  const origin = typeof window !== "undefined" ? window.location.origin : "";
-  const url = `${origin}${path}`;
-  const href = buildWhatsAppShareUrl(`${text}\n${url}`);
+  // Keep SSR and first client render identical; resolve origin on click.
+  const href = buildWhatsAppShareUrl(`${text}\n${path}`);
 
   return (
     <a
@@ -21,8 +20,9 @@ export function ShareWhatsApp({ label, text, path, className }: ShareWhatsAppPro
       rel="noopener noreferrer"
       className={className ?? "share-whatsapp"}
       onClick={(event) => {
-        const liveOrigin = window.location.origin;
-        const liveHref = buildWhatsAppShareUrl(`${text}\n${liveOrigin}${path}`);
+        const liveHref = buildWhatsAppShareUrl(
+          `${text}\n${window.location.origin}${path}`,
+        );
         event.currentTarget.href = liveHref;
       }}
     >

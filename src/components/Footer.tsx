@@ -1,3 +1,4 @@
+﻿import Image from "next/image";
 import Link from "next/link";
 import type { Dictionary } from "@/i18n/dictionaries/en";
 import type { Locale } from "@/i18n/config";
@@ -12,19 +13,21 @@ type FooterProps = {
 export function Footer({ locale, dict }: FooterProps) {
   return (
     <footer className="site-footer">
-      <div className="site-footer__inner">
-        <div className="site-footer__brand">
-          <p className="site-footer__name">{dict.common.company}</p>
-          <p className="site-footer__tagline">{dict.footer.tagline}</p>
-          <ShareWhatsApp
-            label={dict.common.shareWhatsApp}
-            text={`${dict.common.company} — ${dict.meta.description}`}
-            path={`/${locale}`}
-          />
-        </div>
+      <div className="site-footer__stage">
+        <Image
+          src="/images/oregon-footer.jpg"
+          alt=""
+          fill
+          sizes="100vw"
+          quality={90}
+          className="site-footer__image"
+          style={{ objectFit: "cover", objectPosition: "center 45%" }}
+          priority={false}
+        />
+        <div className="site-footer__veil" aria-hidden="true" />
 
-        <div className="site-footer__cols">
-          <div>
+        <div className="site-footer__top">
+          <div className="site-footer__nav">
             <p className="site-footer__label">{dict.footer.explore}</p>
             <ul>
               <li>
@@ -41,7 +44,8 @@ export function Footer({ locale, dict }: FooterProps) {
               </li>
             </ul>
           </div>
-          <div>
+
+          <div className="site-footer__nav">
             <p className="site-footer__label">{dict.contact.directTitle}</p>
             <ul>
               <li>
@@ -55,14 +59,33 @@ export function Footer({ locale, dict }: FooterProps) {
                   WhatsApp
                 </a>
               </li>
+              <li>
+                <ShareWhatsApp
+                  label={dict.common.shareWhatsApp}
+                  text={`${dict.common.company}: ${dict.meta.description}`}
+                  path={`/${locale}`}
+                  className="site-footer__share"
+                />
+              </li>
             </ul>
           </div>
+
+          <p className="site-footer__hero-line">
+            {dict.footer.heroLine.map((line) => (
+              <span key={line}>{line}</span>
+            ))}
+          </p>
+        </div>
+
+        <div className="site-footer__wordmark" aria-hidden="true">
+          {dict.footer.wordmark}
         </div>
       </div>
-      <div className="site-footer__bottom">
+
+      <div className="site-footer__legal">
         <p className="site-footer__disclaimer">{dict.footer.disclaimer}</p>
         <p>
-          © {new Date().getFullYear()} {dict.common.company}. {dict.footer.rights}
+          © 2026 {dict.common.company}. {dict.footer.rights}
         </p>
       </div>
     </footer>

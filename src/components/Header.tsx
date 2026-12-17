@@ -1,10 +1,11 @@
-"use client";
+﻿"use client";
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 import type { Dictionary } from "@/i18n/dictionaries/en";
 import type { Locale } from "@/i18n/config";
+import { LanguageSwitcher } from "./LanguageSwitcher";
 
 type HeaderProps = {
   locale: Locale;
@@ -23,9 +24,6 @@ export function Header({ locale, dict }: HeaderProps) {
     { href: `/${locale}/contact`, label: dict.nav.contact },
   ];
 
-  const otherLocale = dict.nav.languageCode as Locale;
-  const switchedPath = pathname.replace(`/${locale}`, `/${otherLocale}`) || `/${otherLocale}`;
-
   const isActive = (href: string) => {
     if (href === `/${locale}`) return pathname === href;
     return pathname.startsWith(href);
@@ -41,17 +39,6 @@ export function Header({ locale, dict }: HeaderProps) {
             <span className="brand__sub">Pacific Partners</span>
           </span>
         </Link>
-
-        <button
-          type="button"
-          className="nav-toggle"
-          aria-expanded={open}
-          aria-controls="primary-nav"
-          onClick={() => setOpen((value) => !value)}
-        >
-          <span className="sr-only">Menu</span>
-          <span className={open ? "nav-toggle__bars is-open" : "nav-toggle__bars"} />
-        </button>
 
         <nav
           id="primary-nav"
@@ -71,24 +58,28 @@ export function Header({ locale, dict }: HeaderProps) {
               </li>
             ))}
           </ul>
-          <div className="primary-nav__actions">
-            <Link
-              href={switchedPath}
-              className="lang-switch"
-              hrefLang={otherLocale}
-              onClick={() => setOpen(false)}
-            >
-              {dict.nav.language}
-            </Link>
-            <Link
-              href={`/${locale}/contact`}
-              className="btn btn--small"
-              onClick={() => setOpen(false)}
-            >
-              {dict.common.ctaPrimary}
-            </Link>
-          </div>
+          <Link
+            href={`/${locale}/contact`}
+            className="btn btn--small primary-nav__cta"
+            onClick={() => setOpen(false)}
+          >
+            {dict.common.ctaPrimary}
+          </Link>
         </nav>
+
+        <div className="site-header__end">
+          <button
+            type="button"
+            className="nav-toggle"
+            aria-expanded={open}
+            aria-controls="primary-nav"
+            onClick={() => setOpen((value) => !value)}
+          >
+            <span className="sr-only">Menu</span>
+            <span className={open ? "nav-toggle__bars is-open" : "nav-toggle__bars"} />
+          </button>
+          <LanguageSwitcher locale={locale} />
+        </div>
       </div>
     </header>
   );

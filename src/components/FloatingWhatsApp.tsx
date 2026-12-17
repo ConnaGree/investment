@@ -1,4 +1,4 @@
-import { CONTACT } from "@/lib/contact";
+﻿import { CONTACT } from "@/lib/contact";
 
 type FloatingWhatsAppProps = {
   label: string;

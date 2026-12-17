@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { FormEvent, useState } from "react";
 import type { Dictionary } from "@/i18n/dictionaries/en";
@@ -19,7 +19,7 @@ export function ContactForm({ dict }: ContactFormProps) {
     const phone = String(form.get("phone") ?? "").trim();
     const message = String(form.get("message") ?? "").trim();
 
-    const subject = encodeURIComponent(`Meeting request — ${name || "Blue Nile Pacific Partners"}`);
+    const subject = encodeURIComponent(`Meeting request: ${name || "Blue Nile Pacific Partners"}`);
     const body = encodeURIComponent(
       [
         `Name: ${name}`,

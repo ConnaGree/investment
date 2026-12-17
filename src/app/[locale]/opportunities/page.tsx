@@ -3,6 +3,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { isLocale, type Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
+import { Reveal } from "@/components/Reveal";
+import { TechFrame } from "@/components/TechFrame";
 
 export async function generateMetadata({
   params,
@@ -31,29 +33,31 @@ export default async function OpportunitiesPage({
   return (
     <section className="section">
       <div className="shell">
-        <div className="page-hero">
+        <Reveal className="page-hero">
           <p className="section__eyebrow">{dict.opportunities.eyebrow}</p>
           <h1 className="section__title">{dict.opportunities.title}</h1>
           <p className="section__lead">{dict.opportunities.lead}</p>
-        </div>
+        </Reveal>
 
-        <article>
-          <h2 className="section__title" style={{ fontSize: "clamp(1.5rem, 3vw, 2rem)" }}>
+        <Reveal as="article" delay={0.1}>
+          <h2 className="section__title" style={{ fontSize: "clamp(1.8rem, 3.5vw, 2.6rem)", maxWidth: "16ch" }}>
             {dict.opportunities.projectTitle}
           </h2>
           <p className="section__lead">{dict.opportunities.projectBody}</p>
 
-          <ul className="detail-list">
-            {dict.opportunities.details.map((detail) => (
-              <li key={detail.label}>
-                <span>{detail.label}</span>
-                <strong>{detail.value}</strong>
-              </li>
-            ))}
-          </ul>
+          <TechFrame>
+            <ul className="detail-list">
+              {dict.opportunities.details.map((detail) => (
+                <li key={detail.label}>
+                  <span>{detail.label}</span>
+                  <strong>{detail.value}</strong>
+                </li>
+              ))}
+            </ul>
+          </TechFrame>
 
-          <div style={{ marginTop: "2.5rem" }}>
-            <h3 className="section__title" style={{ fontSize: "1.6rem" }}>
+          <div style={{ marginTop: "3.5rem" }}>
+            <h3 className="section__title" style={{ fontSize: "clamp(1.6rem, 3vw, 2.2rem)", maxWidth: "14ch" }}>
               {dict.opportunities.whyTitle}
             </h3>
             <p className="section__lead">{dict.opportunities.whyBody}</p>
@@ -61,12 +65,12 @@ export default async function OpportunitiesPage({
 
           <p className="note-block">{dict.opportunities.note}</p>
 
-          <div style={{ marginTop: "1.75rem" }}>
+          <div style={{ marginTop: "2rem" }}>
             <Link href={`/${locale}/contact`} className="btn">
               {dict.common.ctaPrimary}
             </Link>
           </div>
-        </article>
+        </Reveal>
       </div>
     </section>
   );

@@ -3,6 +3,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { isLocale, type Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
+import { Reveal } from "@/components/Reveal";
+import { TechFrame } from "@/components/TechFrame";
 
 export async function generateMetadata({
   params,
@@ -31,34 +33,38 @@ export default async function HowItWorksPage({
   return (
     <section className="section">
       <div className="shell">
-        <div className="page-hero">
+        <Reveal className="page-hero">
           <p className="section__eyebrow">{dict.howItWorks.eyebrow}</p>
           <h1 className="section__title">{dict.howItWorks.title}</h1>
           <p className="section__lead">{dict.howItWorks.lead}</p>
-        </div>
+        </Reveal>
 
-        <ol className="steps">
-          {dict.howItWorks.steps.map((step) => (
-            <li key={step.number} className="step">
-              <span className="step__number">{step.number}</span>
-              <div>
-                <h3>{step.title}</h3>
-                <p>{step.body}</p>
-              </div>
-            </li>
-          ))}
-        </ol>
+        <TechFrame>
+          <ol className="steps">
+            {dict.howItWorks.steps.map((step, index) => (
+              <Reveal key={step.number} as="li" className="step" delay={index * 0.06}>
+                <span className="step__number">{step.number}</span>
+                <div>
+                  <h3>{step.title}</h3>
+                  <p>{step.body}</p>
+                </div>
+              </Reveal>
+            ))}
+          </ol>
+        </TechFrame>
 
-        <aside className="disclaimer">
+        <Reveal className="disclaimer" delay={0.1}>
           <h3>{dict.howItWorks.disclaimerTitle}</h3>
           <p>{dict.howItWorks.disclaimer}</p>
-        </aside>
+        </Reveal>
 
-        <div style={{ marginTop: "2rem" }}>
-          <Link href={`/${locale}/contact`} className="btn">
-            {dict.common.ctaPrimary}
-          </Link>
-        </div>
+        <Reveal delay={0.12}>
+          <div style={{ marginTop: "2.5rem" }}>
+            <Link href={`/${locale}/contact`} className="btn">
+              {dict.common.ctaPrimary}
+            </Link>
+          </div>
+        </Reveal>
       </div>
     </section>
   );

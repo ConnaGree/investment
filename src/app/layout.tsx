@@ -1,16 +1,17 @@
-import type { Metadata } from "next";
-import { Fraunces, Source_Sans_3, Noto_Sans_Ethiopic } from "next/font/google";
+﻿import type { Metadata } from "next";
+import { Plus_Jakarta_Sans, Noto_Sans_Ethiopic, Libre_Baskerville } from "next/font/google";
 import "./globals.css";
 
-const display = Fraunces({
-  variable: "--font-display",
+const jakarta = Plus_Jakarta_Sans({
+  variable: "--font-jakarta",
   subsets: ["latin"],
   display: "swap",
 });
 
-const sans = Source_Sans_3({
-  variable: "--font-sans",
+const display = Libre_Baskerville({
+  variable: "--font-serif",
   subsets: ["latin"],
+  weight: ["400", "700"],
   display: "swap",
 });
 
@@ -24,7 +25,7 @@ const ethiopic = Noto_Sans_Ethiopic({
 export const metadata: Metadata = {
   title: {
     default: "Blue Nile Pacific Partners",
-    template: "%s · Blue Nile Pacific Partners",
+    template: "%s",
   },
   description:
     "Connecting Ethiopian investors with EB-5 investment opportunities in Oregon, USA.",
@@ -40,7 +41,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${display.variable} ${sans.variable} ${ethiopic.variable} h-full antialiased`}
+      className={`${jakarta.variable} ${display.variable} ${ethiopic.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">{children}</body>
     </html>
