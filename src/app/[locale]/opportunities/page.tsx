@@ -6,6 +6,8 @@ import { getDictionary } from "@/i18n/get-dictionary";
 import { Reveal } from "@/components/Reveal";
 import { TechFrame } from "@/components/TechFrame";
 
+export const instant = false;
+
 export async function generateMetadata({
   params,
 }: {

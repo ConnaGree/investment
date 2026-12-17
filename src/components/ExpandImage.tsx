@@ -50,7 +50,7 @@ export function ExpandImage({ src, alt, eyebrow, title, body }: ExpandImageProps
           trigger: section,
           start: "top top",
           end: "bottom bottom",
-          scrub: true,
+          scrub: 0.85,
           invalidateOnRefresh: true,
         },
       });
@@ -110,7 +110,7 @@ export function ExpandImage({ src, alt, eyebrow, title, body }: ExpandImageProps
             src={src}
             alt={alt}
             fill
-            sizes="100vw"
+            sizes="(min-width: 768px) min(72vw, 640px), min(88vw, 420px)"
             quality={90}
             priority={false}
             className="expand-scene__image"

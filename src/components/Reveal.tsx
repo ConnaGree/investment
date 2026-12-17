@@ -12,14 +12,16 @@ type RevealProps = {
   delay?: number;
   y?: number;
   as?: "div" | "section" | "article" | "li" | "header" | "footer";
+  mode?: "fade" | "lift" | "clip";
 };
 
 export function Reveal({
   children,
   className,
   delay = 0,
-  y = 28,
+  y = 36,
   as: Tag = "div",
+  mode = "lift",
 }: RevealProps) {
   const ref = useRef<HTMLElement | null>(null);
 
@@ -34,18 +36,47 @@ export function Reveal({
     }
 
     const ctx = gsap.context(() => {
+      if (mode === "clip") {
+        gsap.fromTo(
+          el,
+          { autoAlpha: 0, clipPath: "inset(12% 0 12% 0)", y: y * 0.4 },
+          {
+            autoAlpha: 1,
+            clipPath: "inset(0% 0 0% 0)",
+            y: 0,
+            duration: 1.15,
+            delay,
+            ease: "power3.out",
+            scrollTrigger: {
+              trigger: el,
+              start: "top 90%",
+              toggleActions: "play none none none",
+              once: true,
+            },
+          },
+        );
+        return;
+      }
+
       gsap.fromTo(
         el,
-        { autoAlpha: 0, y },
+        {
+          autoAlpha: 0,
+          y: mode === "fade" ? 0 : y,
+          scale: mode === "lift" ? 0.985 : 1,
+          filter: mode === "lift" ? "blur(6px)" : "none",
+        },
         {
           autoAlpha: 1,
           y: 0,
-          duration: 0.95,
+          scale: 1,
+          filter: "blur(0px)",
+          duration: 1.05,
           delay,
           ease: "power3.out",
           scrollTrigger: {
             trigger: el,
-            start: "top 92%",
+            start: "top 90%",
             toggleActions: "play none none none",
             once: true,
           },
@@ -54,9 +85,8 @@ export function Reveal({
     }, el);
 
     ScrollTrigger.refresh();
-
     return () => ctx.revert();
-  }, [delay, y]);
+  }, [delay, y, mode]);
 
   return (
     <Tag ref={ref as never} className={className}>

@@ -8,7 +8,11 @@ import { ShareWhatsApp } from "@/components/ShareWhatsApp";
 import { HeroMotion } from "@/components/HeroMotion";
 import { Reveal } from "@/components/Reveal";
 import { ExpandImage } from "@/components/ExpandImage";
+import { JourneyScroll } from "@/components/JourneyScroll";
+import { Magnetic } from "@/components/Magnetic";
 import { TechFrame } from "@/components/TechFrame";
+
+export const instant = false;
 
 export async function generateMetadata({
   params,
@@ -50,24 +54,33 @@ export default async function HomePage({
                 {dict.home.subhead}
               </p>
               <div className="hero__actions" data-hero-item>
-                <Link href={`/${locale}/contact`} className="btn">
-                  {dict.common.ctaPrimary}
-                </Link>
-                <Link href={`/${locale}/opportunities`} className="btn btn--ghost">
-                  {dict.common.ctaSecondary}
-                </Link>
+                <Magnetic>
+                  <Link href={`/${locale}/contact`} className="btn">
+                    {dict.common.ctaPrimary}
+                  </Link>
+                </Magnetic>
+                <Magnetic strength={12}>
+                  <Link href={`/${locale}/opportunities`} className="btn btn--ghost">
+                    {dict.common.ctaSecondary}
+                  </Link>
+                </Magnetic>
               </div>
             </HeroMotion>
           </TechFrame>
         </div>
       </section>
 
+      <JourneyScroll
+        label={dict.home.journeyLabel}
+        scenes={dict.home.journeyScenes}
+      />
+
       <section className="trust-strip" aria-label="Trust signals">
         <div className="shell">
           <TechFrame>
             <div className="trust-strip__grid">
               {dict.home.trustItems.map((item, index) => (
-                <Reveal key={item.label} className="trust-strip__item" delay={index * 0.05}>
+                <Reveal key={item.label} className="trust-strip__item" delay={index * 0.06}>
                   <p className="trust-strip__label">{item.label}</p>
                   <p className="trust-strip__body">{item.body}</p>
                 </Reveal>
@@ -85,7 +98,7 @@ export default async function HomePage({
           </Reveal>
           <TechFrame className="feature-grid">
             {dict.home.points.map((point, index) => (
-              <Reveal key={point.title} as="article" className="feature" delay={index * 0.08}>
+              <Reveal key={point.title} as="article" className="feature" delay={index * 0.1}>
                 <h3>{point.title}</h3>
                 <p>{point.body}</p>
               </Reveal>
@@ -97,7 +110,7 @@ export default async function HomePage({
       <section className="section section--principal">
         <div className="shell">
           <TechFrame>
-            <Reveal className="principal-card">
+            <Reveal className="principal-card" mode="clip">
               <div className="principal-card__media">
                 <Image
                   src="/images/hunde-abebe.png"
@@ -113,12 +126,16 @@ export default async function HomePage({
                 <p className="principal-card__role">{dict.home.principalRole}</p>
                 <p className="section__lead">{dict.home.principalBody}</p>
                 <div className="principal-card__actions">
-                  <Link href={`/${locale}/about`} className="btn">
-                    {dict.home.principalCta}
-                  </Link>
-                  <Link href={`/${locale}/contact`} className="btn btn--ghost">
-                    {dict.common.ctaPrimary}
-                  </Link>
+                  <Magnetic>
+                    <Link href={`/${locale}/about`} className="btn">
+                      {dict.home.principalCta}
+                    </Link>
+                  </Magnetic>
+                  <Magnetic strength={12}>
+                    <Link href={`/${locale}/contact`} className="btn btn--ghost">
+                      {dict.common.ctaPrimary}
+                    </Link>
+                  </Magnetic>
                 </div>
               </div>
             </Reveal>
@@ -132,15 +149,21 @@ export default async function HomePage({
             <p className="section__eyebrow">{dict.home.oregonScrollEyebrow}</p>
             <h2 className="section__title">{dict.home.oregonScrollTitle}</h2>
           </Reveal>
-          <div className="oregon-static__grid">
+          <div className="oregon-static__grid oregon-static__grid--three">
             {dict.home.oregonScroll.map((item, index) => (
-              <Reveal key={item.title} as="article" className="oregon-static__item" delay={index * 0.06}>
+              <Reveal
+                key={item.title}
+                as="article"
+                className="oregon-static__item"
+                delay={index * 0.08}
+                mode="clip"
+              >
                 <figure className="oregon-static__media">
                   <Image
                     src={item.image}
                     alt={item.alt}
                     fill
-                    sizes="(max-width: 900px) 100vw, 50vw"
+                    sizes="(max-width: 900px) 100vw, 33vw"
                     quality={90}
                     className="oregon-static__image"
                     style={{ objectFit: "cover", objectPosition: "center" }}
@@ -197,9 +220,11 @@ export default async function HomePage({
               <h2>{dict.home.bridgeTitle}</h2>
               <p>{dict.home.bridgeBody}</p>
               <div className="bridge__actions">
-                <Link href={`/${locale}/about`} className="btn">
-                  {dict.nav.about}
-                </Link>
+                <Magnetic>
+                  <Link href={`/${locale}/about`} className="btn">
+                    {dict.nav.about}
+                  </Link>
+                </Magnetic>
                 <ShareWhatsApp
                   label={dict.common.shareWhatsApp}
                   text={`${dict.common.company}: ${dict.meta.description}`}

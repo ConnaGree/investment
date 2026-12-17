@@ -25,14 +25,19 @@ export function HeroMotion({ children }: HeroMotionProps) {
     const ctx = gsap.context(() => {
       gsap.fromTo(
         items,
-        { autoAlpha: 0, y: 36 },
+        {
+          autoAlpha: 0,
+          y: 42,
+          filter: "blur(8px)",
+        },
         {
           autoAlpha: 1,
           y: 0,
-          duration: 1.15,
-          stagger: 0.12,
+          filter: "blur(0px)",
+          duration: 1.2,
+          stagger: 0.14,
           ease: "power3.out",
-          delay: 0.08,
+          delay: 0.12,
         },
       );
     }, root);

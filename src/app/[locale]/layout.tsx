@@ -6,6 +6,9 @@ import { SmoothScroll } from "@/components/SmoothScroll";
 import { isLocale, locales, type Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
 
+// Locale is required for the whole chrome; no shared shell without URL data.
+export const instant = false;
+
 export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));
 }

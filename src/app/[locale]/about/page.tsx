@@ -6,6 +6,8 @@ import { isLocale, type Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { Reveal } from "@/components/Reveal";
 
+export const instant = false;
+
 export async function generateMetadata({
   params,
 }: {
