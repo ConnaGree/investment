@@ -23,6 +23,9 @@ const ethiopic = Noto_Sans_Ethiopic({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(
+    process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
+  ),
   title: {
     default: "Blue Nile Pacific Partners",
     template: "%s",
@@ -34,6 +37,14 @@ export const metadata: Metadata = {
     description:
       "Connecting Ethiopian investors with EB-5 investment opportunities in Oregon, USA.",
     type: "website",
+    siteName: "Blue Nile Pacific Partners",
+    locale: "en_US",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Blue Nile Pacific Partners",
+    description:
+      "Connecting Ethiopian investors with EB-5 investment opportunities in Oregon, USA.",
   },
 };
 
