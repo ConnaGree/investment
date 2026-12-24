@@ -4,7 +4,7 @@ export const am: Dictionary = {
   meta: {
     title: "ብሉ ናይል ፓሲፊክ ፓርትነርስ",
     description:
-      "ከኢትዮጵያ ወደ ኦረጎን የEB-5 ድልድይ፣ በክላካማስ ካውንቲ የመኖሪያ ህክምና ቤት ጀምሮ።",
+      "ከኢትዮጵያ ወደ ኦረጎን የEB-5 ድልድይ፣ በመኖሪያ ህክምና ቤት ጀምሮ።",
   },
   nav: {
     home: "መነሻ",
@@ -33,17 +33,20 @@ export const am: Dictionary = {
     heroLine: ["የEB-5 ድልድይ", "ከኢትዮጵያ ወደ ኦረጎን", "ለቤተሰቦች የተሰራ"],
     wordmark: "BLUE NILE",
     disclaimer:
-      "ብሉ ናይል ፓሲፊክ ፓርትነርስ ማስተዋወቅ ያመቻቻል። የኢሚግሬሽን እና የገንዘብ ምንጭ ጉዳዮች ለፈቃድ ላላቸው ጠበቆች ናቸው። ይህ ጣቢያ መረጃ ብቻ ነው።",
+      "ብሉ ናይል ፓሲፊክ ፓርትነርስ ማስተዋወቅ ያመቻቻል። የኢሚግሬሽን እና የገንዘብ ምንጭ ምክር ከፈቃድ ጠበቆች፣ ከህጋዊ አጋራችን Mona Shah & Partners Global ጨምሮ፣ ይገኛል። ይህ ጣቢያ መረጃ ብቻ ነው።",
+    partnerLabel: "ህጋዊ አጋር",
   },
   home: {
     brand: "Blue Nile Pacific Partners",
     headline: "በኦረጎን ኢንቨስት ያድርጉ። ለቤተሰብዎ መንገድ ይገንቡ።",
-    subhead: "ለኢትዮጵያ ባለሀብቶች የEB-5 ማስተዋወቅ፣ በክላካማስ ካውንቲ ጀምሮ።",
+    subhead: "ለኢትዮጵያ ባለሀብቶች የEB-5 ማስተዋወቅ፣ በኦረጎን የመኖሪያ ህክምና ቤት ጀምሮ።",
+    heroNileAlt: "በኢትዮጵያ ደጋማ ቦታ የብሉ ናይል ፏፏቴ",
+    heroOregonAlt: "በኦረጎን የኮሎምቢያ ወንዝ እና የአስቶሪያ-ሜግለር ድልድይ",
     sectionTitle: "እድሉ በአጭሩ",
     sectionBody: "ካፒታል በአሜሪካ ስራ ይፈጥራል። ቤተሰቦች EB-5ን ከፈቃድ ጠበቆች ጋር ይገመግማሉ።",
     points: [
       {
-        title: "ወደ $1 ሚሊዮን",
+        title: "በግምት 1 ሚሊዮን ዶላር",
         body: "ለአንድ ብቁ ባለሀብት የተለመደ መጠን።",
       },
       {
@@ -52,7 +55,7 @@ export const am: Dictionary = {
       },
       {
         title: "ኦረጎን መጀመሪያ",
-        body: "በክላካማስ ካውንቲ የመኖሪያ ህክምና ቤት።",
+        body: "በኦረጎን የመኖሪያ ህክምና ቤት።",
       },
     ],
     bridgeTitle: "ከብሉ ናይል ወደ ፓሲፊክ",
@@ -63,33 +66,6 @@ export const am: Dictionary = {
     bridgeVisualOregon: "ኦረጎን",
     bridgeVisualNile: "ብሉ ናይል",
     bridgeVisualPacific: "ፓሲፊክ ኖርዝዌስት",
-    journeyLabel: "ወደ ኦረጎን ጉዞ",
-    journeyScenes: [
-      {
-        title: "ከምንጩ ይጀምሩ",
-        body: "ከኢትዮጵያ ተራሮች፣ ወደ ኦረጎን የሚወስደውን መንገድ ለመከተል ይሸብልሉ።",
-      },
-      {
-        title: "የት እንደሚያፈሱ ይምረጡ",
-        body: "ብቁ የEB-5 ፕሮጀክት ይምረጡ እና የገንዘብዎን ህጋዊ ምንጭ ያስረዱ።",
-      },
-      {
-        title: "በግልጽ እቅድ ይሻገሩ",
-        body: "ማመልከቻዎን ያስገቡ እና ቤተሰብዎን ለቪዛ ሂደት ያዘጋጁ።",
-      },
-      {
-        title: "ወደ አረንጓዴው",
-        body: "ቪዛ ከተሰጠ በኋላ እንደ ሁኔታዊ ቋሚ ነዋሪ ይድረሱ።",
-      },
-      {
-        title: "ኦረጎንን ቤት ያድርጉት",
-        body: "የፕሮግራሙን ሁኔታዎች ያሟሉ፣ ከዚያ ያስወግዱ እና ይቆዩ።",
-      },
-    ],
-    expandEyebrow: "ኦረጎን",
-    expandTitle: "ዘላቂ ነገር የሚገነባበት ቦታ",
-    expandBody: "ጸጥ ያሉ የባህር ዳርቻዎች፣ ጠንካራ ማህበረሰቦች፣ ክላካማስ ካውንቲ።",
-    expandAlt: "በካኖን ቢች ኦረጎን ኮረብታ ላይ ቤት በፀሐይ መውጫ",
     trustItems: [
       { label: "በኦረጎን የተመሰረተ", body: "የፖርትላንድ አካባቢ" },
       { label: "ፈቃድ ያለው Realtor", body: "Advantage Realty LLC" },
@@ -104,17 +80,20 @@ export const am: Dictionary = {
     clarityTitle: "ግልጽ ሚናዎች",
     clarityLead: "እኛ እናስተዋውቃለን። ጠበቃ ይመክራል። እርስዎ ይወስናሉ።",
     clarityDoTitle: "እንረዳለን",
-    clarityDontTitle: "አንሰጥም",
+    clarityDontTitle: "የህግ አማካሪዎች ይረዳሉ",
     clarityDo: [
       "የኦረጎን እድል በቀላል ቋንቋ",
       "የፕሮጀክት እና የስራ አውድ",
       "ወደ ፈቃድ ባለሙያዎች ማስተላለፍ",
     ],
     clarityDont: [
-      "የኢሚግሬሽን ህጋዊ ምክር",
-      "የገንዘብ ምንጭ ውሳኔ",
-      "የማጽደቅ ወይም የመመለስ ዋስትና",
+      "የኢሚግሬሽን ጥያቄዎች እና የማመልከቻ ምክር",
+      "የገንዘብ ምንጭ ግምገማ",
+      "ከማንኛውም ቁርጠኝነት በፊት ነፃ ምክር",
     ],
+    clarityPartner:
+      "ከMona Shah & Partners Global ጋር እንሰራለን፤ እነዚህን ህጋዊ ደረጃዎች ሊረዱ ይችላሉ።",
+    clarityPartnerCta: "mshahlaw.com ይጎብኙ",
     oregonScrollEyebrow: "ኦረጎን",
     oregonScrollTitle: "ለምን ኦረጎን",
     oregonScroll: [
@@ -123,14 +102,14 @@ export const am: Dictionary = {
         title: "ፓሲፊክ ኖርዝዌስት",
         body: "ባህር፣ ደን፣ ጠንካራ ማህበረሰቦች።",
         image: "/images/oregon-scroll-1.jpg",
-        alt: "የአስቶሪያ-ሜግለር ድልድይ ከላይ እይታ በኮሎምቢያ ወንዝ ላይ"
+        alt: "የአስቶሪያ-ሜግለር ድልድይ ከላይ እይታ በኮሎምቢያ ወንዝ ላይ",
       },
       {
         number: "02",
-        title: "ክላካማስ ካውንቲ",
-        body: "ከፖርትላንድ አጠገብ፣ በጥንቃቄ ለመስራት ቦታ።",
-        image: "/images/oregon-scroll-2.jpg",
-        alt: "የኦረጎን ኮረብታዎች",
+        title: "ቤት የሚሉት ቦታ",
+        body: "አረጋውያን እና አካል ጉዳተኞች ቤት የሚሉትን ቦታ እንዲያገኙ መርዳት።",
+        image: "/images/place-to-call-home.jpg",
+        alt: "አንዲት አረጋዊት እና አንድ ወጣት በማህበረሰብ ክፍል ውስጥ እየተሳሳቁ፣ ከኋላቸው አረጋውያን ተቀምጠዋል",
       },
       {
         number: "03",
@@ -147,7 +126,7 @@ export const am: Dictionary = {
     lead: "የኦረጎን ገበያ እውቀት እና ለኢትዮጵያ ቤተሰቦች ግልጽ ድልድይ።",
     photoAlt: "የሁንዴ አበበ ሙያዊ ፎቶ",
     body: [
-      "እንደ ብሉ ናይል ፓሲፊክ ፓርትነርስ ዋና አስተዳዳሪ፣ ሁንዴ የተመረጡ የኦረጎን እድሎችን ያስተዋውቃል፣ በክላካማስ ካውንቲ የመኖሪያ ህክምና ቤት ጀምሮ።",
+      "እንደ ብሉ ናይል ፓሲፊክ ፓርትነርስ ዋና አስተዳዳሪ፣ ሁንዴ የተመረጡ የኦረጎን እድሎችን ያስተዋውቃል፣ አረጋውያን እና አካል ጉዳተኞች ቤት የሚሉትን ቦታ እንዲያገኙ በሚረዳ የመኖሪያ ህክምና ቤት ጀምሮ።",
       "በAdvantage Realty LLC ፈቃድ ያለው Realtor ነው፣ ስለዚህ ባለሀብቶች በቦታው ካለ ሰው ጋር ይሰራሉ።",
     ],
     credentialsTitle: "ዳራ",
@@ -156,17 +135,24 @@ export const am: Dictionary = {
       "Realtor፣ Advantage Realty LLC",
       "በኦረጎን፣ አሜሪካ የተመሰረተ",
     ],
+    partnerEyebrow: "ህጋዊ አጋር",
+    partnerTitle: "Mona Shah & Partners Global",
+    partnerBody: [
+      "ብሉ ናይል ፓሲፊክ ፓርትነርስ በ1998 ከተመሰረተው፣ በኒው ዮርክ ከተማ የሚገኝ እና በዩናይትድ ኪንግደም ቢሮ ካለው አነስተኛ የህግ ቢሮ Mona Shah & Partners Global (MSP Global) ጋር ይሰራል።",
+      "MSP Global የአሜሪካ የንግድ እና የኢንቨስትመንት ኢሚግሬሽን፣ የEB-5 ፕሮጀክት፣ የክልል ማዕከል እና የባለሀብት ጉዳዮችን እንዲሁም ተዛማጅ የኮርፖሬት ህግን ይመክራል። ቢሮው ቤተሰቦችን እና ፕሮጀክቶችን በብቁነት፣ በገንዘብ ምንጭ እና በEB-5 ማመልከቻ ህጋዊ ደረጃዎች ይረዳል።",
+    ],
+    partnerCta: "mshahlaw.com ይጎብኙ",
   },
   opportunities: {
     title: "እድሎች",
     eyebrow: "ኦረጎን፣ EB-5",
-    lead: "መጀመሪያ ፕሮጀክት፡ በክላካማስ ካውንቲ አዲስ የመኖሪያ ህክምና ቤት፣ ቢያንስ 10 W-2 ስራዎች።",
-    projectTitle: "ክላካማስ ካውንቲ የመኖሪያ ህክምና ቤት",
+    lead: "መጀመሪያ ፕሮጀክት፡ በኦረጎን አዲስ የመኖሪያ ህክምና ቤት፣ ቢያንስ 10 W-2 ስራዎች፣ አረጋውያን እና አካል ጉዳተኞች ቤት የሚሉትን ቦታ እንዲያገኙ የሚረዳ።",
+    projectTitle: "የኦረጎን የመኖሪያ ህክምና ቤት",
     projectBody: "በሁንዴ አበበ አመራር። እውነተኛ አገልግሎትና ስራ። ዝርዝር በግል ይጋራል።",
     details: [
-      { label: "አካባቢ", value: "ክላካማስ ካውንቲ፣ ኦረጎን" },
+      { label: "አካባቢ", value: "ኦረጎን" },
       { label: "አይነት", value: "የመኖሪያ ህክምና ቤት" },
-      { label: "መጠን", value: "በአንድ ባለሀብት ወደ $1 ሚሊዮን" },
+      { label: "መጠን", value: "በአንድ ባለሀብት በግምት 1 ሚሊዮን ዶላር" },
       { label: "ስራዎች", value: "ቢያንስ 10 W-2" },
     ],
     whyTitle: "ለምን አስፈላጊ ነው",
@@ -191,7 +177,7 @@ export const am: Dictionary = {
       {
         number: "03",
         title: "ጠበቃ",
-        body: "ብቁነትና የገንዘብ ምንጭ በፈቃድ ጠበቆች።",
+        body: "ብቁነትና የገንዘብ ምንጭ በፈቃድ ጠበቆች፣ ከህጋዊ አጋራችን Mona Shah & Partners Global ጨምሮ።",
       },
       {
         number: "04",
@@ -201,7 +187,8 @@ export const am: Dictionary = {
     ],
     disclaimerTitle: "ህጋዊ ማስታወሻ",
     disclaimer:
-      "እኛ ማስተዋወቅ እናመቻቻለን። የኢሚግሬሽን ህጋዊ ምክር ወይም የገንዘብ ምንጭ ውሳኔ አንሰጥም። ከማንኛውም ቁርጠኝነት በፊት ነፃ ምክር ይጠይቁ።",
+      "እኛ ማስተዋወቅ እናመቻቻለን፣ ቤተሰቦችንም ከፈቃድ የህግ አማካሪዎች፣ ከMona Shah & Partners Global ጨምሮ፣ ለኢሚግሬሽን እና ለገንዘብ ምንጭ ምክር እናገናኛለን። ከማንኛውም ቁርጠኝነት በፊት ከጠበቃ ጋር ይነጋገሩ።",
+    partnerCta: "mshahlaw.com ይጎብኙ",
   },
   contact: {
     title: "ያግኙን",

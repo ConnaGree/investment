@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { isLocale, type Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { Reveal } from "@/components/Reveal";
+import { LEGAL_PARTNER } from "@/lib/partner";
 
 export const instant = false;
 
@@ -75,6 +76,22 @@ export default async function AboutPage({
             </div>
           </Reveal>
         </div>
+
+        <Reveal className="partner-block" delay={0.1}>
+          <p className="section__eyebrow">{dict.about.partnerEyebrow}</p>
+          <h2 className="partner-block__title">{dict.about.partnerTitle}</h2>
+          {dict.about.partnerBody.map((paragraph) => (
+            <p key={paragraph}>{paragraph}</p>
+          ))}
+          <a
+            href={LEGAL_PARTNER.url}
+            className="partner-block__link"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {dict.about.partnerCta}
+          </a>
+        </Reveal>
       </div>
     </section>
   );

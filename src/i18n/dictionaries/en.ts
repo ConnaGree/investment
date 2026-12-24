@@ -2,7 +2,7 @@ export const en = {
   meta: {
     title: "Blue Nile Pacific Partners",
     description:
-      "An EB-5 bridge from Ethiopia to Oregon, starting with a Clackamas County residential treatment home.",
+      "An EB-5 bridge from Ethiopia to Oregon, starting with a residential treatment home.",
   },
   nav: {
     home: "Home",
@@ -31,19 +31,22 @@ export const en = {
     heroLine: ["AN EB-5 BRIDGE", "FROM ETHIOPIA TO OREGON", "BUILT FOR FAMILIES"],
     wordmark: "BLUE NILE",
     disclaimer:
-      "Blue Nile Pacific Partners facilitates introductions. Immigration and source-of-funds guidance must come from licensed attorneys. This site is informational and is not an offer to sell securities.",
+      "Blue Nile Pacific Partners facilitates introductions. Immigration and source-of-funds guidance is available through licensed attorneys, including our legal partner Mona Shah & Partners Global. This site is informational and is not an offer to sell securities.",
+    partnerLabel: "Legal partner",
   },
   home: {
     brand: "Blue Nile Pacific Partners",
     headline: "Invest in Oregon. Build a path for your family.",
     subhead:
-      "EB-5 introductions for Ethiopian investors, starting in Clackamas County.",
+      "EB-5 introductions for Ethiopian investors, starting with a residential treatment home in Oregon.",
+    heroNileAlt: "Blue Nile Falls in the Ethiopian highlands",
+    heroOregonAlt: "The Columbia River and Astoria-Megler Bridge in Oregon",
     sectionTitle: "The opportunity, in brief",
     sectionBody:
       "Capital creates U.S. jobs. Families evaluate residency through EB-5 with licensed counsel.",
     points: [
       {
-        title: "About $1 million",
+        title: "About 1 million dollars",
         body: "Typical investment scale per qualifying investor.",
       },
       {
@@ -52,7 +55,7 @@ export const en = {
       },
       {
         title: "Oregon first",
-        body: "A residential treatment home in Clackamas County.",
+        body: "A residential treatment home in Oregon.",
       },
     ],
     bridgeTitle: "Blue Nile to the Pacific",
@@ -63,33 +66,6 @@ export const en = {
     bridgeVisualOregon: "Oregon",
     bridgeVisualNile: "Blue Nile",
     bridgeVisualPacific: "Pacific Northwest",
-    journeyLabel: "Journey to Oregon",
-    journeyScenes: [
-      {
-        title: "Begin at the source",
-        body: "From the Ethiopian highlands, scroll to follow the path to Oregon.",
-      },
-      {
-        title: "Choose where to invest",
-        body: "Select a qualifying EB-5 project and document the lawful source of your funds.",
-      },
-      {
-        title: "Cross with a clear plan",
-        body: "File your petition and prepare your family for the visa process.",
-      },
-      {
-        title: "Into the evergreen",
-        body: "Once your visa is issued, arrive as a conditional permanent resident.",
-      },
-      {
-        title: "Make Oregon home",
-        body: "Meet the program conditions, then apply to remove them and stay.",
-      },
-    ],
-    expandEyebrow: "Oregon",
-    expandTitle: "A place to build something lasting",
-    expandBody: "Quiet coasts, steady communities, Clackamas County.",
-    expandAlt: "House on a hillside overlooking Cannon Beach, Oregon at sunrise",
     trustItems: [
       { label: "Based in Oregon", body: "Portland metro presence" },
       { label: "Licensed Realtor", body: "Advantage Realty LLC" },
@@ -105,17 +81,20 @@ export const en = {
     clarityTitle: "Clear roles",
     clarityLead: "We introduce. Counsel advises. You decide.",
     clarityDoTitle: "We help with",
-    clarityDontTitle: "We do not",
+    clarityDontTitle: "Legal advisers help with",
     clarityDo: [
       "Plain-language Oregon introductions",
       "Project and job-creation context",
       "Warm handoffs to licensed professionals",
     ],
     clarityDont: [
-      "Immigration legal advice",
-      "Source-of-funds determinations",
-      "Guarantees of approval or returns",
+      "Immigration questions and petition guidance",
+      "Source-of-funds review",
+      "Independent advice before any commitment",
     ],
+    clarityPartner:
+      "We work with Mona Shah & Partners Global, who can help with these legal steps.",
+    clarityPartnerCta: "Visit mshahlaw.com",
     oregonScrollEyebrow: "Oregon",
     oregonScrollTitle: "Why Oregon",
     oregonScroll: [
@@ -128,10 +107,10 @@ export const en = {
       },
       {
         number: "02",
-        title: "Clackamas County",
-        body: "Near Portland, room to operate with care.",
-        image: "/images/oregon-scroll-2.jpg",
-        alt: "Misty Oregon hills and evergreen forest",
+        title: "A place to call home",
+        body: "Helping elderly and disabled residents find a place they can call home.",
+        image: "/images/place-to-call-home.jpg",
+        alt: "An older woman and a younger man smiling together in a community room with older residents seated behind them",
       },
       {
         number: "03",
@@ -149,7 +128,7 @@ export const en = {
       "Oregon market knowledge and a clear bridge for Ethiopian families evaluating EB-5.",
     photoAlt: "Professional headshot of Hunde Abebe in a blue suit",
     body: [
-      "As Principal of Blue Nile Pacific Partners, Hunde introduces carefully selected Oregon opportunities, beginning with a Clackamas County residential treatment home.",
+      "As Principal of Blue Nile Pacific Partners, Hunde introduces carefully selected Oregon opportunities, beginning with a residential treatment home that helps elderly and disabled people find a place they can call home.",
       "He is a licensed Realtor with Advantage Realty LLC in the Portland metro area, so investors work with someone on the ground.",
     ],
     credentialsTitle: "Background",
@@ -158,19 +137,26 @@ export const en = {
       "Realtor, Advantage Realty LLC",
       "Based in Oregon, USA",
     ],
+    partnerEyebrow: "Legal partner",
+    partnerTitle: "Mona Shah & Partners Global",
+    partnerBody: [
+      "Blue Nile Pacific Partners works with Mona Shah & Partners Global (MSP Global), a boutique law firm founded in 1998 and based in New York City, with an office in the United Kingdom.",
+      "MSP Global advises on U.S. business and investment immigration, including EB-5 project, regional center, and investor matters, as well as related corporate law. The firm helps families and projects with eligibility, source-of-funds questions, and the legal steps of an EB-5 petition.",
+    ],
+    partnerCta: "Visit mshahlaw.com",
   },
   opportunities: {
     title: "Opportunities",
     eyebrow: "Oregon, EB-5",
     lead:
-      "First project: a new residential treatment home in Clackamas County, designed for at least 10 W-2 jobs.",
-    projectTitle: "Clackamas County Residential Treatment Home",
+      "First project: a new residential treatment home in Oregon, designed for at least 10 W-2 jobs and to help elderly and disabled residents find a place they can call home.",
+    projectTitle: "Oregon Residential Treatment Home",
     projectBody:
       "Led by Principal Hunde Abebe. Real services, real employment, private review for serious inquiries.",
     details: [
-      { label: "Location", value: "Clackamas County, Oregon" },
+      { label: "Location", value: "Oregon" },
       { label: "Type", value: "Residential treatment home" },
-      { label: "Scale", value: "About $1 million per investor" },
+      { label: "Scale", value: "About 1 million dollars per investor" },
       { label: "Jobs", value: "At least 10 W-2 positions" },
     ],
     whyTitle: "Why it matters",
@@ -196,7 +182,7 @@ export const en = {
       {
         number: "03",
         title: "Counsel",
-        body: "Licensed attorneys handle eligibility and source of funds.",
+        body: "Licensed attorneys, including our legal partner Mona Shah & Partners Global, handle eligibility and source of funds.",
       },
       {
         number: "04",
@@ -206,7 +192,8 @@ export const en = {
     ],
     disclaimerTitle: "Legal note",
     disclaimer:
-      "We facilitate introductions. We do not provide immigration legal advice or source-of-funds determinations. Seek independent counsel before any commitment.",
+      "We facilitate introductions and connect families with licensed legal advisers, including Mona Shah & Partners Global, for immigration and source-of-funds guidance. Speak with counsel before any commitment.",
+    partnerCta: "Visit mshahlaw.com",
   },
   contact: {
     title: "Contact",

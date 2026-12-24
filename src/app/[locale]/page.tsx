@@ -5,12 +5,10 @@ import { notFound } from "next/navigation";
 import { isLocale, type Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { ShareWhatsApp } from "@/components/ShareWhatsApp";
-import { HeroMotion } from "@/components/HeroMotion";
 import { Reveal } from "@/components/Reveal";
-import { ExpandImage } from "@/components/ExpandImage";
-import { JourneyScroll } from "@/components/JourneyScroll";
 import { Magnetic } from "@/components/Magnetic";
 import { TechFrame } from "@/components/TechFrame";
+import { LEGAL_PARTNER } from "@/lib/partner";
 
 export const instant = false;
 
@@ -41,39 +39,52 @@ export default async function HomePage({
   return (
     <>
       <section className="hero">
+        <div className="hero__backdrop">
+          <div className="hero__photo hero__photo--nile">
+            <Image
+              src="/images/blue-nile-falls.jpg"
+              alt={dict.home.heroNileAlt}
+              fill
+              sizes="(max-width: 900px) 100vw, 55vw"
+              quality={90}
+              loading="eager"
+              fetchPriority="high"
+              className="hero__image hero__image--nile"
+            />
+          </div>
+          <div className="hero__photo hero__photo--oregon">
+            <Image
+              src="/images/oregon-scroll-1.jpg"
+              alt={dict.home.heroOregonAlt}
+              fill
+              sizes="(max-width: 900px) 100vw, 45vw"
+              quality={90}
+              loading="eager"
+              className="hero__image hero__image--oregon"
+            />
+          </div>
+          <div className="hero__veil" aria-hidden="true" />
+        </div>
         <div className="hero__content">
           <TechFrame className="hero__panel">
-            <HeroMotion>
-              <h1 className="hero__brand" data-hero-item>
-                {dict.home.brand}
-              </h1>
-              <p className="hero__headline" data-hero-item>
-                {dict.home.headline}
-              </p>
-              <p className="hero__subhead" data-hero-item>
-                {dict.home.subhead}
-              </p>
-              <div className="hero__actions" data-hero-item>
-                <Magnetic>
-                  <Link href={`/${locale}/contact`} className="btn">
-                    {dict.common.ctaPrimary}
-                  </Link>
-                </Magnetic>
-                <Magnetic strength={12}>
-                  <Link href={`/${locale}/opportunities`} className="btn btn--ghost">
-                    {dict.common.ctaSecondary}
-                  </Link>
-                </Magnetic>
-              </div>
-            </HeroMotion>
+            <h1 className="hero__brand">{dict.home.brand}</h1>
+            <p className="hero__headline">{dict.home.headline}</p>
+            <p className="hero__subhead">{dict.home.subhead}</p>
+            <div className="hero__actions">
+              <Magnetic>
+                <Link href={`/${locale}/contact`} className="btn">
+                  {dict.common.ctaPrimary}
+                </Link>
+              </Magnetic>
+              <Magnetic strength={12}>
+                <Link href={`/${locale}/opportunities`} className="btn btn--ghost">
+                  {dict.common.ctaSecondary}
+                </Link>
+              </Magnetic>
+            </div>
           </TechFrame>
         </div>
       </section>
-
-      <JourneyScroll
-        label={dict.home.journeyLabel}
-        scenes={dict.home.journeyScenes}
-      />
 
       <section className="trust-strip" aria-label="Trust signals">
         <div className="shell">
@@ -178,14 +189,6 @@ export default async function HomePage({
         </div>
       </section>
 
-      <ExpandImage
-        src="/images/oregon-expand.jpg"
-        alt={dict.home.expandAlt}
-        eyebrow={dict.home.expandEyebrow}
-        title={dict.home.expandTitle}
-        body={dict.home.expandBody}
-      />
-
       <section className="section">
         <div className="shell">
           <Reveal>
@@ -208,6 +211,12 @@ export default async function HomePage({
                   <li key={item}>{item}</li>
                 ))}
               </ul>
+              <p className="clarity-panel__partner">
+                {dict.home.clarityPartner}{" "}
+                <a href={LEGAL_PARTNER.url} target="_blank" rel="noopener noreferrer">
+                  {dict.home.clarityPartnerCta}
+                </a>
+              </p>
             </Reveal>
           </TechFrame>
         </div>

@@ -3,6 +3,7 @@ import Link from "next/link";
 import type { Dictionary } from "@/i18n/dictionaries/en";
 import type { Locale } from "@/i18n/config";
 import { CONTACT } from "@/lib/contact";
+import { LEGAL_PARTNER } from "@/lib/partner";
 import { ShareWhatsApp } from "./ShareWhatsApp";
 
 type FooterProps = {
@@ -15,13 +16,21 @@ export function Footer({ locale, dict }: FooterProps) {
     <footer className="site-footer">
       <div className="site-footer__stage">
         <Image
-          src="/images/oregon-footer.jpg"
+          src="/images/footer.jpg"
           alt=""
           fill
           sizes="100vw"
           quality={90}
-          className="site-footer__image"
-          style={{ objectFit: "cover", objectPosition: "center 45%" }}
+          className="site-footer__image site-footer__image--full"
+          priority={false}
+        />
+        <Image
+          src="/images/footer-photo.jpg"
+          alt=""
+          fill
+          sizes="100vw"
+          quality={90}
+          className="site-footer__image site-footer__image--photo"
           priority={false}
         />
         <div className="site-footer__veil" aria-hidden="true" />
@@ -67,6 +76,11 @@ export function Footer({ locale, dict }: FooterProps) {
                   className="site-footer__share"
                 />
               </li>
+              <li>
+                <a href={LEGAL_PARTNER.url} target="_blank" rel="noopener noreferrer">
+                  {dict.footer.partnerLabel}: {LEGAL_PARTNER.displayUrl}
+                </a>
+              </li>
             </ul>
           </div>
 
@@ -78,7 +92,14 @@ export function Footer({ locale, dict }: FooterProps) {
         </div>
 
         <div className="site-footer__wordmark" aria-hidden="true">
-          {dict.footer.wordmark}
+          <Image
+            src="/images/blue-nile-wordmark.svg"
+            alt=""
+            width={2377}
+            height={303}
+            unoptimized
+            className="site-footer__wordmark-image"
+          />
         </div>
       </div>
 
