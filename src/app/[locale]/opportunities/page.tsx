@@ -42,7 +42,7 @@ export default async function OpportunitiesPage({
         </Reveal>
 
         <Reveal as="article" delay={0.1}>
-          <h2 className="section__title" style={{ fontSize: "clamp(1.8rem, 3.5vw, 2.6rem)", maxWidth: "16ch" }}>
+          <h2 className="section__title" style={{ fontSize: "clamp(1.8rem, 3.5vw, 2.6rem)", maxWidth: "18rem" }}>
             {dict.opportunities.projectTitle}
           </h2>
           <p className="section__lead">{dict.opportunities.projectBody}</p>
@@ -59,7 +59,7 @@ export default async function OpportunitiesPage({
           </TechFrame>
 
           <div style={{ marginTop: "3.5rem" }}>
-            <h3 className="section__title" style={{ fontSize: "clamp(1.6rem, 3vw, 2.2rem)", maxWidth: "14ch" }}>
+            <h3 className="section__title" style={{ fontSize: "clamp(1.6rem, 3vw, 2.2rem)", maxWidth: "16rem" }}>
               {dict.opportunities.whyTitle}
             </h3>
             <p className="section__lead">{dict.opportunities.whyBody}</p>
