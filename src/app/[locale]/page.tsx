@@ -8,7 +8,6 @@ import { ShareWhatsApp } from "@/components/ShareWhatsApp";
 import { Reveal } from "@/components/Reveal";
 import { Magnetic } from "@/components/Magnetic";
 import { TechFrame } from "@/components/TechFrame";
-import { LEGAL_PARTNER } from "@/lib/partner";
 
 export const instant = false;
 
@@ -211,12 +210,7 @@ export default async function HomePage({
                   <li key={item}>{item}</li>
                 ))}
               </ul>
-              <p className="clarity-panel__partner">
-                {dict.home.clarityPartner}{" "}
-                <a href={LEGAL_PARTNER.url} target="_blank" rel="noopener noreferrer">
-                  {dict.home.clarityPartnerCta}
-                </a>
-              </p>
+              <p className="clarity-panel__partner">{dict.home.clarityPartner}</p>
             </Reveal>
           </TechFrame>
         </div>

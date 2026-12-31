@@ -3,7 +3,6 @@ import Link from "next/link";
 import type { Dictionary } from "@/i18n/dictionaries/en";
 import type { Locale } from "@/i18n/config";
 import { CONTACT } from "@/lib/contact";
-import { LEGAL_PARTNER } from "@/lib/partner";
 import { ShareWhatsApp } from "./ShareWhatsApp";
 
 type FooterProps = {
@@ -75,11 +74,6 @@ export function Footer({ locale, dict }: FooterProps) {
                   path={`/${locale}`}
                   className="site-footer__share"
                 />
-              </li>
-              <li>
-                <a href={LEGAL_PARTNER.url} target="_blank" rel="noopener noreferrer">
-                  {dict.footer.partnerLabel}: {LEGAL_PARTNER.displayUrl}
-                </a>
               </li>
             </ul>
           </div>

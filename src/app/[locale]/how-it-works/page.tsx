@@ -5,7 +5,6 @@ import { isLocale, type Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { Reveal } from "@/components/Reveal";
 import { TechFrame } from "@/components/TechFrame";
-import { LEGAL_PARTNER } from "@/lib/partner";
 
 export const instant = false;
 
@@ -59,11 +58,6 @@ export default async function HowItWorksPage({
         <Reveal className="disclaimer" delay={0.1}>
           <h3>{dict.howItWorks.disclaimerTitle}</h3>
           <p>{dict.howItWorks.disclaimer}</p>
-          <p className="disclaimer__partner">
-            <a href={LEGAL_PARTNER.url} target="_blank" rel="noopener noreferrer">
-              {dict.howItWorks.partnerCta}
-            </a>
-          </p>
         </Reveal>
 
         <Reveal delay={0.12}>

@@ -31,8 +31,7 @@ export const en = {
     heroLine: ["AN EB-5 BRIDGE", "FROM ETHIOPIA TO OREGON", "BUILT FOR FAMILIES"],
     wordmark: "BLUE NILE",
     disclaimer:
-      "Blue Nile Pacific Partners facilitates introductions. Immigration and source-of-funds guidance is available through licensed attorneys, including our legal partner Mona Shah & Partners Global. This site is informational and is not an offer to sell securities.",
-    partnerLabel: "Legal partner",
+      "Blue Nile Pacific Partners facilitates introductions. Immigration and source-of-funds guidance is available through licensed attorneys. This site is informational and is not an offer to sell securities.",
   },
   home: {
     brand: "Blue Nile Pacific Partners",
@@ -46,16 +45,20 @@ export const en = {
       "Capital creates U.S. jobs. Families evaluate residency through EB-5 with licensed counsel.",
     points: [
       {
-        title: "About 1 million dollars",
-        body: "Typical investment scale per qualifying investor.",
+        title: "EB-5 investment capital",
+        body: "The standard investment amount required for the EB-5 program is $1,050,000. You can invest personally or through your own company (LLC).",
       },
       {
-        title: "10+ W-2 jobs",
-        body: "Projects designed around lasting employment.",
+        title: "Job creation",
+        body: "The project creates more than 10 permanent, full-time jobs. The workers are lawful W-2 employees who are registered and paid wages under U.S. law.",
       },
       {
-        title: "Oregon first",
-        body: "A residential treatment home in Oregon.",
+        title: "Project location: Oregon, USA",
+        body: "It is a residential care home in the State of Oregon. It provides day-and-night care, professional supervision, and a comfortable residence for children and adults who need mental health support.",
+      },
+      {
+        title: "Secure payment through escrow (Escrow)",
+        body: "Your money is held in a licensed escrow account under attorney supervision. It is released to the project only when the agreement is signed, the source of funds is verified, and the I-526E petition is approved by USCIS.",
       },
     ],
     bridgeTitle: "Blue Nile to the Pacific",
@@ -93,8 +96,7 @@ export const en = {
       "Independent advice before any commitment",
     ],
     clarityPartner:
-      "We work with Mona Shah & Partners Global, who can help with these legal steps.",
-    clarityPartnerCta: "Visit mshahlaw.com",
+      "Licensed legal advisers can help with these steps. Speak with counsel before any commitment.",
     oregonScrollEyebrow: "Oregon",
     oregonScrollTitle: "Why Oregon",
     oregonScroll: [
@@ -137,13 +139,13 @@ export const en = {
       "Realtor, Advantage Realty LLC",
       "Based in Oregon, USA",
     ],
-    partnerEyebrow: "Legal partner",
-    partnerTitle: "Mona Shah & Partners Global",
-    partnerBody: [
-      "Blue Nile Pacific Partners works with Mona Shah & Partners Global (MSP Global), a boutique law firm founded in 1998 and based in New York City, with an office in the United Kingdom.",
-      "MSP Global advises on U.S. business and investment immigration, including EB-5 project, regional center, and investor matters, as well as related corporate law. The firm helps families and projects with eligibility, source-of-funds questions, and the legal steps of an EB-5 petition.",
+    eb5Eyebrow: "EB-5",
+    eb5Title: "What the program requires",
+    eb5Body: [
+      "EB-5 allows an investor and immediate family to seek permanent residence in the United States by investing in an enterprise that creates jobs for qualifying U.S. workers. It does not require family sponsorship, a job offer, or day-to-day operation of a business.",
+      "Each investment must create at least 10 full-time, permanent jobs for qualifying U.S. workers. Full-time generally means at least 35 hours a week. Qualifying workers include U.S. citizens, lawful permanent residents, and certain immigrants authorized to work in the United States. The investor and immediate family members do not count toward that requirement.",
+      "The source of the investment funds must be documented in detail. Common sources include employment earnings, business income, the sale of assets, inheritance, gifts, and loans secured by the investor’s own assets. Licensed immigration attorneys review eligibility, source of funds, and the petition. Blue Nile Pacific Partners facilitates introductions and does not provide legal advice.",
     ],
-    partnerCta: "Visit mshahlaw.com",
   },
   opportunities: {
     title: "Opportunities",
@@ -182,7 +184,7 @@ export const en = {
       {
         number: "03",
         title: "Counsel",
-        body: "Licensed attorneys, including our legal partner Mona Shah & Partners Global, handle eligibility and source of funds.",
+        body: "Licensed attorneys review eligibility and source of funds. The path of the investment funds must be documented in detail.",
       },
       {
         number: "04",
@@ -192,8 +194,7 @@ export const en = {
     ],
     disclaimerTitle: "Legal note",
     disclaimer:
-      "We facilitate introductions and connect families with licensed legal advisers, including Mona Shah & Partners Global, for immigration and source-of-funds guidance. Speak with counsel before any commitment.",
-    partnerCta: "Visit mshahlaw.com",
+      "We facilitate introductions and connect families with licensed legal advisers for immigration and source-of-funds guidance. Speak with counsel before any commitment.",
   },
   contact: {
     title: "Contact",
